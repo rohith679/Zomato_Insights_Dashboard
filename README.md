@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing restaurant data from Zomato to extract key business insights on cuisines, customer preferences, delivery trends, and location-based performance.
 
-![Dashboard Preview](https://your-image-link-if-any.com) <!-- Replace with actual image if needed -->
+![Dashboard Preview](./screenshots/Zomato_Insights_Dashboard.jpg) 
 
 ---
 
@@ -56,11 +56,6 @@ This project focuses on extracting actionable insights from a dataset of 9500+ r
 
 ---
 
-## 📌 Screenshots
-
-*(Include relevant screenshots from your Power BI dashboard here — optional but impactful)*
-
----
 
 ## 📬 Contact
 
